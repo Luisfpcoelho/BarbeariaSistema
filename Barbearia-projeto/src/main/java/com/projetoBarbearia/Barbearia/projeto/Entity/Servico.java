@@ -1,9 +1,7 @@
 package com.projetoBarbearia.Barbearia.projeto.Entity;
 
 import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
+import lombok.*;
 
 import java.math.BigDecimal;
 import java.sql.Time;
@@ -11,6 +9,8 @@ import java.util.UUID;
 
 @NoArgsConstructor
 @AllArgsConstructor
+@Getter
+@Setter
 @Data
 @Entity
 @Table(name = "tb_servico")

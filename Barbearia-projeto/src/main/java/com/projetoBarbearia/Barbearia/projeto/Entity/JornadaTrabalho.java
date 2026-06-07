@@ -1,13 +1,14 @@
 package com.projetoBarbearia.Barbearia.projeto.Entity;
 
 import jakarta.persistence.*;
-import lombok.Data;
-import lombok.NoArgsConstructor;
-import lombok.AllArgsConstructor;
+import lombok.*;
+
 import java.time.LocalTime;
 
 @Entity
 @Table(name = "tb_jornadaTrabalho")
+@Getter
+@Setter
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
